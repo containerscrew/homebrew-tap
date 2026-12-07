@@ -5,21 +5,21 @@
 class Rsecure < Formula
   desc "Secure file encryption using pure Rust and AES"
   homepage "https://github.com/containerscrew/rsecure"
-  version "0.9.0"
+  version "0.10.0"
   license "GPL-3.0-or-later"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/containerscrew/rsecure/releases/download/0.9.0/rsecure_0.9.0_darwin_amd64.tar.gz"
-      sha256 "bace8dd26090302838590a1aae4741e3d9e0c4d45bdf390c02a7a4432b352eed"
+      url "https://github.com/containerscrew/rsecure/releases/download/0.10.0/rsecure_0.10.0_darwin_amd64.tar.gz"
+      sha256 "ed546f0d614e7b84baa6605beb5ab665da35c13f484a32ade37115ad26284074"
 
       define_method(:install) do
         bin.install "rsecure"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/containerscrew/rsecure/releases/download/0.9.0/rsecure_0.9.0_darwin_arm64.tar.gz"
-      sha256 "7e3e0d5d42f0fde4846b09aa9772f1f8e285fcfb8d8ee6fad38a8c7766dd29b9"
+      url "https://github.com/containerscrew/rsecure/releases/download/0.10.0/rsecure_0.10.0_darwin_arm64.tar.gz"
+      sha256 "644d0a693aa277169a4085f2d8a8b0077f644638627452683f99ee911f655808"
 
       define_method(:install) do
         bin.install "rsecure"
@@ -29,15 +29,15 @@ class Rsecure < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/containerscrew/rsecure/releases/download/0.9.0/rsecure_0.9.0_linux_amd64.tar.gz"
-      sha256 "82876fbb719c32057a4cd6065123a3d7eca1957091e400912261855fe244b4a8"
+      url "https://github.com/containerscrew/rsecure/releases/download/0.10.0/rsecure_0.10.0_linux_amd64.tar.gz"
+      sha256 "65df7570591d7246d03592257c428d335957eb944455456b93e4d4a9f75a73b0"
       define_method(:install) do
         bin.install "rsecure"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/containerscrew/rsecure/releases/download/0.9.0/rsecure_0.9.0_linux_arm64.tar.gz"
-      sha256 "e191a45ca4d727718211ca3b14e0457e04824e4c8cd056759a8d15466d941835"
+      url "https://github.com/containerscrew/rsecure/releases/download/0.10.0/rsecure_0.10.0_linux_arm64.tar.gz"
+      sha256 "2864cb79dacc6860a558ee6b94f77b59f6864bdc30185ec35e6c6a3e37609350"
       define_method(:install) do
         bin.install "rsecure"
       end
